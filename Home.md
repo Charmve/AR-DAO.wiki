@@ -2,10 +2,10 @@ Welcome to the AR-DAO wiki!
 
 - Hello, DAO!
 - AR-DAO is you need
-- How to work
-- BUILD it!
-- ENJOY!
-- You are the **center** of the world
+- HOW TO WORK
+- BUILD IT !
+- ENJOY !
+- You are the **CENTER** of the world
 
 <br>
 
