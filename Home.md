@@ -33,8 +33,4 @@ DAO Framework
 
 :sari: Let's BUILD THE WORLD!
 
-<br>
 
-<p align="center">
-Code with :heart: & :coffee: @ <a href="https://github.com/Charmve" target=blank>Charmve</a> 2022
-</p>
