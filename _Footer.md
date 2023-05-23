@@ -9,7 +9,7 @@
 
 <br>
 <p align="right">
-Code with :heart: & :coffee: @ <a href="https://github.com/Charmve" target=blank>Charmve</a> 2022
+Code with :heart: & :coffee: <a href="https://github.com/Charmve" target=blank>@Charmve</a> 2022
 </p>
 </div>
 
